@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Секретная Админ-панель</h2>
+<p>Список пользователей:</p>
+<ul>
+    {% for u in users %}
+        <li>{{ u.username }} — {{ u.role }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
